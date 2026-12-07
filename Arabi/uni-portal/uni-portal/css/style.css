@@ -1,0 +1,27 @@
+:root{--bg:#f4f6fb;--card:#fff;--text:#1f2937;--muted:#6b7280;--primary:#4f46e5;--border:#e5e7eb;--danger:#dc2626;--ok:#16a34a}
+[data-theme=dark]{--bg:#0f172a;--card:#1e293b;--text:#e5e7eb;--muted:#94a3b8;--border:#334155}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:var(--primary);color:#fff;flex-wrap:wrap;gap:8px}
+.navbar a{color:#fff;text-decoration:none;margin-left:16px}
+.brand{font-weight:700;font-size:1.2rem;margin:0!important}
+#themeBtn{background:transparent;border:0;font-size:1.1rem;cursor:pointer;margin-left:12px}
+.container{max-width:1000px;margin:24px auto;padding:0 16px;flex:1;width:100%}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px;margin-bottom:20px}
+h1,h2{margin-top:0}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
+th{color:var(--muted);font-size:.85rem;text-transform:uppercase}
+input,select{width:100%;padding:10px;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);margin:4px 0 12px}
+label{font-size:.9rem;color:var(--muted)}
+.btn{display:inline-block;padding:8px 16px;background:var(--primary);color:#fff;border:0;border-radius:6px;cursor:pointer;text-decoration:none;font-size:.9rem}
+.btn.danger{background:var(--danger)}.btn.ok{background:var(--ok)}
+.btn:disabled{opacity:.5}
+.alert{padding:12px;border-radius:6px;margin-bottom:16px;color:#fff;background:var(--ok)}
+.alert.error{background:var(--danger)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.stat{text-align:center}.stat b{font-size:2rem;display:block;color:var(--primary)}
+.form-box{max-width:420px;margin:auto}
+.badge{padding:2px 8px;border-radius:12px;background:var(--border);font-size:.8rem}
+.footer{text-align:center;padding:16px;color:var(--muted);font-size:.85rem}
+@media(max-width:640px){table{font-size:.85rem}.navbar a{margin-left:8px}}
